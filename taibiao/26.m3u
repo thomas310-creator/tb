@@ -2,3 +2,92 @@
 https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
 #EXTINF:-1 tvg-name="" tvg-logo="" group-title="上海",金山
 https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8
+
+#电影
+#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://epg.deny.vip/cctv/CCTV-6.png" group-title="电影",CCTV-6 电影频道
+http://192.168.31.1:4022/udp/233.18.204.72:5140
+
+#电视剧
+#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://epg.deny.vip/cctv/CCTV-8.png" group-title="电视剧",CCTV-8 电视剧
+http://192.168.31.1:4022/udp/233.18.204.74:5140
+
+
+#综艺
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://epg.deny.vip/cctv/CCTV-3.png" group-title="综艺",CCTV-3 综艺
+http://192.168.31.1:4022/udp/233.18.204.69:5140
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://epg.deny.vip/cctv/CCTV-15.png" group-title="综艺",CCTV-15 音乐
+http://192.168.31.1:4022/udp/233.18.204.81:5140
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://epg.deny.vip/cctv/CCTV-11.png" group-title="综艺",CCTV-11 戏曲
+http://192.168.31.1:4022/udp/233.18.204.77:5140
+
+#动漫
+#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://epg.deny.vip/cctv/CCTV-14.png" group-title="动漫",CCTV-14 少儿
+http://192.168.31.1:4022/udp/233.18.204.80:5140
+
+#体育
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://epg.deny.vip/cctv/CCTV-5.png" group-title="体育",CCTV-5 体育
+http://192.168.31.1:4022/udp/233.18.204.71:5140
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV-5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="体育",CCTV-5+ 体育赛事
+http://192.168.31.1:4022/udp/233.18.204.67:5140
+#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://epg.deny.vip/cctv/CCTV-16.png" group-title="体育",CCTV-16 奥林匹克
+http://192.168.31.1:4022/udp/233.18.204.114:5140
+
+#新闻综合
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://epg.deny.vip/cctv/CCTV-13.png" group-title="新闻",CCTV-13 新闻
+http://192.168.31.1:4022/udp/233.18.204.79:5140
+#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://epg.deny.vip/cctv/CCTV-4.png" group-title="新闻",CCTV-4 中文国际
+http://192.168.31.1:4022/udp/233.18.204.70:5140
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://epg.deny.vip/cctv/CCTV-1.png" group-title="新闻",CCTV-1 综合
+http://192.168.31.1:4022/udp/233.18.204.52:5140
+#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://epg.deny.vip/cctv/CCTV-2.png" group-title="新闻",CCTV-2 财经
+http://192.168.31.1:4022/udp/233.18.204.68:5140
+#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://epg.deny.vip/cctv/CCTV-7.png" group-title="新闻",CCTV-7 国防军事
+http://192.168.31.1:4022/udp/233.18.204.73:5140
+
+#纪实科教
+#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://epg.deny.vip/cctv/CCTV-17.png" group-title="纪实科教",CCTV-17 农业农村
+http://192.168.31.1:4022/udp/233.18.204.83:5140
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://epg.deny.vip/cctv/CCTV-9.png" group-title="纪实科教",CCTV-9 纪录
+http://192.168.31.1:4022/udp/233.18.204.75:5140
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://epg.deny.vip/cctv/CCTV-10.png" group-title="纪实科教",CCTV-10 科教
+http://192.168.31.1:4022/udp/233.18.204.76:5140
+#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://epg.deny.vip/cctv/CCTV-12.png" group-title="纪实科教",CCTV-12 社会与法
+http://192.168.31.1:4022/udp/233.18.204.78:5140
+
+#央视
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://epg.deny.vip/cctv/CCTV-1.png" group-title="央视",CCTV-1 综合
+http://192.168.31.1:4022/udp/233.18.204.52:5140
+#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://epg.deny.vip/cctv/CCTV-2.png" group-title="央视",CCTV-2 财经
+http://192.168.31.1:4022/udp/233.18.204.68:5140
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://epg.deny.vip/cctv/CCTV-3.png" group-title="央视",CCTV-3 综艺
+http://192.168.31.1:4022/udp/233.18.204.69:5140
+#EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://epg.deny.vip/cctv/CCTV-4.png" group-title="央视",CCTV-4 中文国际
+http://192.168.31.1:4022/udp/233.18.204.70:5140
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://epg.deny.vip/cctv/CCTV-5.png" group-title="央视",CCTV-5 体育
+http://192.168.31.1:4022/udp/233.18.204.71:5140
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV-5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视",CCTV-5+ 体育赛事
+http://192.168.31.1:4022/udp/233.18.204.67:5140
+#EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://epg.deny.vip/cctv/CCTV-6.png" group-title="央视",CCTV-6 电影频道
+http://192.168.31.1:4022/udp/233.18.204.72:5140
+#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://epg.deny.vip/cctv/CCTV-7.png" group-title="央视",CCTV-7 国防军事
+http://192.168.31.1:4022/udp/233.18.204.73:5140
+#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://epg.deny.vip/cctv/CCTV-8.png" group-title="央视",CCTV-8 电视剧
+http://192.168.31.1:4022/udp/233.18.204.74:5140
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://epg.deny.vip/cctv/CCTV-9.png" group-title="央视",CCTV-9 纪录
+http://192.168.31.1:4022/udp/233.18.204.75:5140
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://epg.deny.vip/cctv/CCTV-10.png" group-title="央视",CCTV-10 科教
+http://192.168.31.1:4022/udp/233.18.204.76:5140
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://epg.deny.vip/cctv/CCTV-11.png" group-title="央视",CCTV-11 戏曲
+http://192.168.31.1:4022/udp/233.18.204.77:5140
+#EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://epg.deny.vip/cctv/CCTV-12.png" group-title="央视",CCTV-12 社会与法
+http://192.168.31.1:4022/udp/233.18.204.78:5140
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://epg.deny.vip/cctv/CCTV-13.png" group-title="央视",CCTV-13 新闻
+http://192.168.31.1:4022/udp/233.18.204.79:5140
+#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://epg.deny.vip/cctv/CCTV-14.png" group-title="央视",CCTV-14 少儿
+http://192.168.31.1:4022/udp/233.18.204.80:5140
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://epg.deny.vip/cctv/CCTV-15.png" group-title="央视",CCTV-15 音乐
+http://192.168.31.1:4022/udp/233.18.204.81:5140
+#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://epg.deny.vip/cctv/CCTV-16.png" group-title="央视",CCTV-16 奥林匹克
+http://192.168.31.1:4022/udp/233.18.204.114:5140
+#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://epg.deny.vip/cctv/CCTV-17.png" group-title="央视",CCTV-17 农业农村
+http://192.168.31.1:4022/udp/233.18.204.83:5140
