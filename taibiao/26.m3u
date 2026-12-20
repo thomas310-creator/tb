@@ -17,9 +17,9 @@ http://192.168.31.1:4022/udp/233.18.204.224:5140
 https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
 #EXTINF:-1 tvg-name="" tvg-logo="" group-title="上海",金山
 https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8
-#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="购物",东方购物1
+#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="上海",东方购物1
 http://192.168.31.1:4022/udp/233.18.204.61:5140
-#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="购物",东方购物2
+#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="上海",东方购物2
 http://192.168.31.1:4022/udp/233.18.204.62:5140
 #EXTINF:-1 tvg-id="上海党建" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/上海党建.png" group-title="上海",上海党建
 http://192.168.31.1:4022/udp/233.18.204.202:5140
