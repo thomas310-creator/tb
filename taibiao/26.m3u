@@ -1,36 +1,174 @@
+#上海
+#EXTINF:-1 tvg-id="上海新闻综合" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/上海新闻综合.png" group-title="上海",新闻综合
+http://192.168.31.1:4022/udp/233.18.204.57:5140
+#EXTINF:-1 tvg-id="东方影视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方影视.png" group-title="上海",东方影视
+http://192.168.31.1:4022/udp/233.18.204.55:5140
+#EXTINF:-1 tvg-id="上海都市" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/SHANGHAI2.png" group-title="上海",都市频道
+http://192.168.31.1:4022/udp/233.18.204.53:5140
+#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/都市剧场.png" group-title="上海",都市剧场
+http://192.168.31.1:4022/udp/233.18.204.48:5140
+#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/生活时尚.png" group-title="上海",生活时尚
+http://192.168.31.1:4022/udp/233.18.204.45:5140
+#EXTINF:-1 tvg-id="五星体育" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/五星体育.png" group-title="上海",五星体育
+http://192.168.31.1:4022/udp/233.18.204.58:5140
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方卫视4K.png" group-title="上海",东方卫视4K
+http://192.168.31.1:4022/udp/233.18.204.224:5140
 #EXTINF:-1 tvg-name="" tvg-logo="https://raw.githubusercontent.com/thomas310-creator/tb/main/taibiao/shanghai/cmtv.png" group-title="上海",崇明
 https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
 #EXTINF:-1 tvg-name="" tvg-logo="" group-title="上海",金山
 https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8
+#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="购物",东方购物1
+http://192.168.31.1:4022/udp/233.18.204.61:5140
+#EXTINF:-1 tvg-id="东方购物" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方购物.png" group-title="购物",东方购物2
+http://192.168.31.1:4022/udp/233.18.204.62:5140
+#EXTINF:-1 tvg-id="上海党建" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/上海党建.png" group-title="上海",上海党建
+http://192.168.31.1:4022/udp/233.18.204.202:5140
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/欢笑剧场.png" group-title="上海",多彩文体4K
+http://192.168.31.1:4022/udp/233.18.204.205:5140
 
 #电影
 #EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://epg.deny.vip/cctv/CCTV-6.png" group-title="电影",CCTV-6 电影频道
 http://192.168.31.1:4022/udp/233.18.204.72:5140
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://epg.112114.eu.org/logo/CHC动作电影.png" group-title="电影",CHC动作电影
+http://192.168.31.1:4022/udp/233.18.204.174:5140
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://epg.112114.eu.org/logo/CHC家庭影院.png" group-title="电影",CHC家庭影院
+http://192.168.31.1:4022/udp/233.18.204.173:5140
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://epg.112114.eu.org/logo/CHC高清电影.png" group-title="电影",CHC高清电影
+http://192.168.31.1:4022/udp/233.18.204.175:5140
+#EXTINF:-1 tvg-id="BesTV4k电影" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/BesTV4k电影.png" group-title="电影",BesTV4k电影
+http://192.168.200.1:4022/udp/233.18.204.169:5140
 
 #电视剧
+#EXTINF:-1 tvg-id="东方影视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方影视.png" group-title="电视剧",东方影视
+http://192.168.31.1:4022/udp/233.18.204.55:5140
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="第一剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV第一剧场.png" group-title="电视剧",CCTV第一剧场
+http://192.168.31.1:4022/udp/233.18.204.184:5140
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云剧场.png" group-title="电视剧",CCTV风云剧场
+http://192.168.31.1:4022/udp/233.18.204.183:5140
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV怀旧剧场.png" group-title="电视剧",CCTV怀旧剧场
+http://192.168.31.1:4022/udp/233.18.204.182:5140
 #EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://epg.deny.vip/cctv/CCTV-8.png" group-title="电视剧",CCTV-8 电视剧
-http://192.168.31.1:4022/udp/233.18.204.74:5140
+http://192.168.31.1:4022/udp/233.18.204.221:5140
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV-4K" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV4K.png" group-title="电视剧",CCTV 4K HDR
+http://192.168.31.1:4022/udp/233.18.204.204:5140
+
+#卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方卫视4K.png" group-title="卫视",东方卫视4K
+http://192.168.31.1:4022/udp/233.18.204.224:5140
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/浙江卫视4K.png" group-title="卫视",浙江卫视4K
+http://192.168.31.1:4022/udp/233.18.204.229:5140
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南卫视4K.png" group-title="卫视",湖南卫视4K
+http://192.168.31.1:4022/udp/233.18.204.227:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/江苏卫视4K.png" group-title="卫视",江苏卫视4K
+http://192.168.31.1:4022/udp/233.18.204.226:5140
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/北京卫视4K.png" group-title="卫视",北京卫视4K
+http://192.168.31.1:4022/udp/233.18.204.209:5140
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/广东卫视4K.png" group-title="卫视",广东卫视4K
+http://192.168.31.1:4022/udp/233.18.204.218:5140
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/深圳卫视4K.png" group-title="卫视",深圳卫视4K
+http://192.168.31.1:4022/udp/233.18.204.219:5140
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/山东卫视4K.png" group-title="卫视",山东卫视4K
+http://192.168.31.1:4022/udp/233.18.204.228:5140
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
+http://192.168.31.1:4022/udp/233.18.204.225:5140
+#EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/安徽卫视.png" group-title="卫视",安徽卫视
+http://192.168.31.1:4022/udp/233.18.204.93:5140
+#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东南卫视.png" group-title="卫视",东南卫视
+http://192.168.31.1:4022/udp/233.18.204.94:5140
+#EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/河南卫视.png" group-title="卫视",河南卫视
+http://192.168.31.1:4022/udp/233.18.204.105:5140
+#EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/河北卫视.png" group-title="卫视",河北卫视
+http://192.168.31.1:4022/udp/233.18.204.103:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/江西卫视.png" group-title="卫视",江西卫视
+http://192.168.31.1:4022/udp/233.18.204.95:5140
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/甘肃卫视.png" group-title="卫视",甘肃卫视
+http://192.168.31.1:4022/udp/233.18.204.110:5140
+#EXTINF:-1 tvg-id="山西卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/山西卫视.png" group-title="卫视",山西卫视
+http://192.168.31.1:4022/udp/233.18.204.211:5140
+#EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/陕西卫视.png" group-title="卫视",陕西卫视
+http://192.168.31.1:4022/udp/233.18.204.223:5140
+#EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖北卫视.png" group-title="卫视",湖北卫视
+http://192.168.31.1:4022/udp/233.18.204.92:5140
+#EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/云南卫视.png" group-title="卫视",云南卫视
+http://192.168.31.1:4022/udp/233.18.204.106:5140
+#EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/贵州卫视.png" group-title="卫视",贵州卫视
+http://192.168.31.1:4022/udp/233.18.204.101:5140
+#EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/广西卫视.png" group-title="卫视",广西卫视
+http://192.168.31.1:4022/udp/233.18.204.107:5140
+#EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/重庆卫视.png" group-title="卫视",重庆卫视
+http://192.168.31.1:4022/udp/233.18.204.100:5140
+#EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/天津卫视.png" group-title="卫视",天津卫视
+http://192.168.31.1:4022/udp/233.18.204.97:5140
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/黑龙江卫视.png" group-title="卫视",黑龙江卫视
+http://192.168.31.1:4022/udp/233.18.204.90:5140
+#EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/吉林卫视.png" group-title="卫视",吉林卫视
+http://192.168.31.1:4022/udp/233.18.204.108:5140
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/辽宁卫视.png" group-title="卫视",辽宁卫视
+http://192.168.31.1:4022/udp/233.18.204.96:5140
+#EXTINF:-1 tvg-id="海南卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/海南卫视.png" group-title="卫视",海南卫视
+http://192.168.31.1:4022/udp/233.18.204.102:5140
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://192.168.31.1:4022/udp/233.18.204.217:5140
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/宁夏卫视.png" group-title="卫视",宁夏卫视
+http://192.168.31.1:4022/udp/233.18.204.230:5140
+#EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/青海卫视.png" group-title="卫视",青海卫视
+http://192.168.31.1:4022/udp/233.18.204.112:5140
+#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/新疆卫视.png" group-title="卫视",新疆卫视
+http://192.168.31.1:4022/udp/233.18.204.220:5140
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://epg.deny.vip/ws/xizang.png" group-title="卫视",西藏卫视
+http://192.168.31.1:4022/udp/233.18.204.222:5140
+#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://epg.deny.vip/ws/sansha.png" group-title="卫视",三沙卫视
+http://192.168.31.1:4022/udp/233.18.204.172:5140
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://epg.deny.vip/ws/bingtuan.png" group-title="卫视",兵团卫视
+http://192.168.31.1:4022/udp/233.18.204.221:5140
 
 
-#综艺
-#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://epg.deny.vip/cctv/CCTV-3.png" group-title="综艺",CCTV-3 综艺
+#娱乐
+#EXTINF:-1 tvg-id="上海都市" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/SHANGHAI2.png" group-title="娱乐",都市频道
+http://192.168.31.1:4022/udp/233.18.204.53:5140
+#EXTINF:-1 tvg-id="文化精品" tvg-name="央视文化精品" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV文化精品.png" group-title="娱乐",CCTV文化精品
+http://192.168.31.1:4022/udp/233.18.204.186:5140
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="女性时尚" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV女性时尚.png" group-title="娱乐",CCTV女性时尚
+http://192.168.31.1:4022/udp/233.18.204.180:5140
+#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/都市剧场.png" group-title="娱乐",都市剧场
+http://192.168.31.1:4022/udp/233.18.204.48:5140
+#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/生活时尚.png" group-title="娱乐",生活时尚
+http://192.168.31.1:4022/udp/233.18.204.45:5140
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云音乐.png" group-title="娱乐",CCTV风云音乐
+http://192.168.31.1:4022/udp/233.18.204.185:5140
+#EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://epg.deny.vip/cctv/CCTV-3.png" group-title="娱乐",CCTV-3 综艺
 http://192.168.31.1:4022/udp/233.18.204.69:5140
-#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://epg.deny.vip/cctv/CCTV-15.png" group-title="综艺",CCTV-15 音乐
+#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://epg.deny.vip/cctv/CCTV-15.png" group-title="娱乐",CCTV-15 音乐
 http://192.168.31.1:4022/udp/233.18.204.81:5140
-#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://epg.deny.vip/cctv/CCTV-11.png" group-title="综艺",CCTV-11 戏曲
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/欢笑剧场.png" group-title="娱乐",多彩文体4K
+http://192.168.31.1:4022/udp/233.18.204.205:5140
+#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://epg.deny.vip/cctv/CCTV-11.png" group-title="娱乐",CCTV-11 戏曲
 http://192.168.31.1:4022/udp/233.18.204.77:5140
 
 #动漫
 #EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://epg.deny.vip/cctv/CCTV-14.png" group-title="动漫",CCTV-14 少儿
 http://192.168.31.1:4022/udp/233.18.204.80:5140
+#EXTINF:-1 tvg-id="BesTV4k动画" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/BesTV4k动画.png" group-title="动漫",BesTV4k动画
+http://192.168.31.1:4022/udp/233.18.204.171:5140
+#EXTINF:-1 tvg-id="早期教育" tvg-name="早期教育" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CETV早期教育.png" group-title="动漫",CETV早期教育
+http://192.168.31.1:4022/udp/233.18.204.187:5140
 
 #体育
+#EXTINF:-1 tvg-id="五星体育" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/五星体育.png" group-title="体育",五星体育
+http://192.168.31.1:4022/udp/233.18.204.58:5140
 #EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://epg.deny.vip/cctv/CCTV-5.png" group-title="体育",CCTV-5 体育
 http://192.168.31.1:4022/udp/233.18.204.71:5140
 #EXTINF:-1 tvg-id="6" tvg-name="CCTV-5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="体育",CCTV-5+ 体育赛事
 http://192.168.31.1:4022/udp/233.18.204.67:5140
 #EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://epg.deny.vip/cctv/CCTV-16.png" group-title="体育",CCTV-16 奥林匹克
 http://192.168.31.1:4022/udp/233.18.204.114:5140
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云足球.png" group-title="体育",CCTV风云足球
+http://192.168.31.1:4022/udp/233.18.204.176:5140
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="央视台球" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV央视台球.png" group-title="体育",CCTV央视台球
+http://192.168.200.1:4022/udp/233.18.204.177:5140
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" vg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV高尔夫网球.png" group-title="体育",CCTV高尔夫网球
+http://192.168.31.1:4022/udp/233.18.204.181:5140
+
 
 #新闻综合
 #EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://epg.deny.vip/cctv/CCTV-13.png" group-title="新闻",CCTV-13 新闻
@@ -47,12 +185,26 @@ http://192.168.31.1:4022/udp/233.18.204.73:5140
 #纪实科教
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://epg.deny.vip/cctv/CCTV-17.png" group-title="纪实科教",CCTV-17 农业农村
 http://192.168.31.1:4022/udp/233.18.204.83:5140
+#EXTINF:-1 tvg-id="BesTV4k记录" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/BesTV4k记录.png" group-title="纪实科教",BesTV4k记录
+http://192.168.31.1:4022/udp/233.18.204.170:5140
 #EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://epg.deny.vip/cctv/CCTV-9.png" group-title="纪实科教",CCTV-9 纪录
 http://192.168.31.1:4022/udp/233.18.204.75:5140
 #EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://epg.deny.vip/cctv/CCTV-10.png" group-title="纪实科教",CCTV-10 科教
 http://192.168.31.1:4022/udp/233.18.204.76:5140
 #EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://epg.deny.vip/cctv/CCTV-12.png" group-title="纪实科教",CCTV-12 社会与法
 http://192.168.31.1:4022/udp/233.18.204.78:5140
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/金鹰纪实.png" group-title="纪实科教",金鹰纪实
+http://192.168.31.1:4022/udp/233.18.204.104:5140
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV世界地理.png" group-title="纪实科教",CCTV世界地理
+http://192.168.31.1:4022/udp/233.18.204.179:5140
+#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV兵器科技.png" group-title="纪实科教",CCTV兵器科技
+http://192.168.31.1:4022/udp/233.18.204.178:5140
+#EXTINF:-1 tvg-id="CETV1" tvg-name="中国教育-1" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CETV1.png" group-title="纪实科教",CETV1
+http://192.168.31.1:4022/udp/233.18.204.98:5140
+#EXTINF:-1 tvg-id="CETV2" tvg-name="中国教育-2" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CETV2.png" group-title="纪实科教",CETV2
+http://192.168.31.1:4022/udp/233.18.204.154:5140
+#EXTINF:-1 tvg-id="CETV4" tvg-name="中国教育-4" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CETV4.png" group-title="纪实科教",CETV4
+http://192.168.31.1:4022/udp/233.18.204.111:5140
 
 #央视
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://epg.deny.vip/cctv/CCTV-1.png" group-title="央视",CCTV-1 综合
@@ -91,3 +243,27 @@ http://192.168.31.1:4022/udp/233.18.204.81:5140
 http://192.168.31.1:4022/udp/233.18.204.114:5140
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://epg.deny.vip/cctv/CCTV-17.png" group-title="央视",CCTV-17 农业农村
 http://192.168.31.1:4022/udp/233.18.204.83:5140
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="第一剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV第一剧场.png" group-title="央视",CCTV第一剧场
+http://192.168.31.1:4022/udp/233.18.204.184:5140
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云剧场.png" group-title="央视",CCTV风云剧场
+http://192.168.31.1:4022/udp/233.18.204.183:5140
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV怀旧剧场.png" group-title="央视",CCTV怀旧剧场
+http://192.168.31.1:4022/udp/233.18.204.182:5140
+#EXTINF:-1 tvg-id="文化精品" tvg-name="央视文化精品" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV文化精品.png" group-title="央视",CCTV文化精品
+http://192.168.31.1:4022/udp/233.18.204.186:5140
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="女性时尚" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV女性时尚.png" group-title="央视",CCTV女性时尚
+http://192.168.31.1:4022/udp/233.18.204.180:5140
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV世界地理.png" group-title="央视",CCTV世界地理
+http://192.168.31.1:4022/udp/233.18.204.179:5140
+#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV兵器科技.png" group-title="央视",CCTV兵器科技
+http://192.168.31.1:4022/udp/233.18.204.178:5140
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云音乐.png" group-title="央视",CCTV风云音乐
+http://192.168.31.1:4022/udp/233.18.204.185:5140
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV风云足球.png" group-title="央视",CCTV风云足球
+http://192.168.31.1:4022/udp/233.18.204.176:5140
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="央视台球" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV央视台球.png" group-title="央视",CCTV央视台球
+http://192.168.200.1:4022/udp/233.18.204.177:5140
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" vg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV高尔夫网球.png" group-title="央视",CCTV高尔夫网球
+http://192.168.31.1:4022/udp/233.18.204.181:5140
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV-4K" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/CCTV4K.png" group-title="央视",CCTV 4K HDR
+http://192.168.31.1:4022/udp/233.18.204.204:5140
