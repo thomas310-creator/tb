@@ -51,7 +51,7 @@ http://192.168.31.1:4022/udp/233.18.204.72:5140
 http://192.168.31.1:4022/udp/233.18.204.174:5140
 #EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://epg.112114.eu.org/logo/CHC家庭影院.png" group-title="电影",CHC家庭影院
 http://192.168.31.1:4022/udp/233.18.204.173:5140
-#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://epg.112114.eu.org/logo/CHC高清电影.png" group-title="电影",CHC高清电影
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://epg.deny.vip/szpd/CHC3.png" group-title="电影",CHC高清电影
 http://192.168.31.1:4022/udp/233.18.204.175:5140
 #EXTINF:-1 tvg-id="BesTV4k电影" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/BesTV4k电影.png" group-title="电影",BesTV4k电影
 http://192.168.200.1:4022/udp/233.18.204.169:5140
@@ -71,6 +71,8 @@ http://192.168.31.1:4022/udp/233.18.204.221:5140
 http://192.168.31.1:4022/udp/233.18.204.204:5140
 
 #卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方卫视4K.png" group-title="卫视",东方卫视4Kk
+http://192.168.31.1:4022/udp/233.18.204.51:5140?fcc=124.75.25.211%3A7777
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/东方卫视4K.png" group-title="卫视",东方卫视4K
 http://192.168.31.1:4022/udp/233.18.204.224:5140
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/浙江卫视4K.png" group-title="卫视",浙江卫视4K
